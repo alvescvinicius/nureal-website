@@ -1,7 +1,7 @@
 import { Section } from "@/components/layout/Section";
 import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
-import { ScreenshotPlaceholder } from "@/components/ui/ScreenshotPlaceholder";
+import { Screenshot } from "@/components/ui/Screenshot";
 import { siteConfig } from "@/lib/site-config";
 
 export function Hero() {
@@ -23,7 +23,11 @@ export function Hero() {
       </div>
 
       <div className="animate-fade-in mt-16">
-        <ScreenshotPlaceholder label="Screenshot real da Nureal Database IDE (interface principal)" />
+        <Screenshot
+          src="/screenshots/01-visao-geral.webp"
+          alt="Interface principal da Nureal Database IDE: explorador de objetos, editor SQL e grade de resultados"
+          priority
+        />
       </div>
     </Section>
   );
